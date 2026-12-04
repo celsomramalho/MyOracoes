@@ -604,5 +604,82 @@ var ORACOES_OFICIAIS_DATA = [
     "texto": "Santo Anjo do Brasil, vós fostes encarregado pelo\nPai Eterno de guardar esta Terra de Santa Cruz e\najudá-la a crescer e desenvolver-se conforme Seus\ndesígnios benevolentes.\n\nNós cremos no vosso poder junto de Deus\ne confiamos na vossa prontidão em socorrer-nos.\nSede, pois, nosso guia para que cumpramos\nconvosco a nossa missão no mundo.\n\nAjudai a Igreja no Brasil a anunciar Cristo com\nfranqueza e alegria e penetrar toda a sociedade\ncom o fermento do Evangelho.\n\nAfastai, com a força da santa Cruz, todos os poderes\ninimigos que ameaçam o povo brasileiro.\n\nUnimos as nossas preces às vossas. Apresentai-as\ndiante do Trono de Deus, para que, unidas ao sacrifício\nde Jesus, oferecido diariamente em nossos altares,\nalcancem aquelas graças que mais precisamos\nnesta hora de combate espiritual.\n\nE guardai-nos, sempre debaixo do manto protetor\nde Nossa Senhora Aparecida, nossa Mãe e Rainha,\npara que permaneçamos fiéis no caminho de Jesus,\no único que nos conduz da Terra ao Céu.\n\nLá na assembleia de todos os povos, unidos como uma só\nfamília de Deus, louvaremos e agradeceremos convosco\nao Pai Eterno, com Seu Filho e Espírito de Amor,\npor toda a eternidade. \n\nR. Amém.",
     "oculta": false,
     "colapsarNaFala": false
+  },
+  {
+    "id": "oficial_mx9k8uyq",
+    "titulo": "Novena à Imaculada Conceição",
+    "texto": "<b>Oração para todos os dias</b>\n\nDeus vos salve, Maria, cheia de graça e bendita mais que todas as mulheres, Virgem singular, Virgem soberana e perfeita, eleita por Mãe de Deus e preservada por Ele de toda culpa desde o primeiro instante de sua Concepção: Assim como por Eva nos veio a morte, assim nos vem a vida por ti, que pela graça de Deus tens sido eleita para ser Mãe do novo povo que Jesus Cristo tem formado com seu Sangue.\n\nA ti, puríssima Mãe, restauradora da caída linhagem de Adão e Eva, viemos confiantes e suplicantes nesta novena, para rogar que nos concedas a graça de sermos verdadeiros filhos teus e de teu Filho Jesus Cristo, livres de toda mancha de pecado. Confiantes, Virgem Santíssima, que haveis sido feita Mãe de Deus, não somente para vossa dignidade e glória, senão também para salvação nossa e proveito de todo o gênero humano.\n\nConfiantes que jamais se tem ouvido dizer que um somente de quantos tem acudido a vossa proteção e implorado vosso socorro, tem já sido desamparado. Não me deixeis, pois, a mim tampouco, porque se me deixais me perderei; Que eu tampouco quero deixar a vos, antes bem, cada dia quero crescer mais em vossa verdadeira devoção.\n\nAlcançai-me principalmente estas três graças: A primeira, não cometer jamais pecado mortal; a segunda, um grande apreço da virtude cristã, a terceira, uma boa morte. Além disso, dai-me a graça particular que vos peço nesta novena.\n\n[Novena_Imaculada_1dia|oficial_mx9kav9d]\n\n[Novena_Imaculada_2dia|oficial_mx9kc91u]\n\n[Novena_Imaculada_3dia|oficial_mx9kdouv]\n\n[Novena_Imaculada_4dia|oficial_mx9l7byg]\n\n[Novena_Imaculada_5dia|oficial_mx9l7zmu]\n\n[Novena_Imaculada_6dia|oficial_mx9l8nky]\n\n[Novena_Imaculada_7dia|oficial_mx9l9cp4]\n\n[Novena_Imaculada_8dia|oficial_mx9la8ay]\n\n[Novena_Imaculada_9dia|oficial_mx9laxeq]\n\n[Novena_Imaculada_final|oficial_mx9lcsuc]\n",
+    "oculta": false,
+    "colapsarNaFala": false
+  },
+  {
+    "id": "oficial_mx9kav9d",
+    "titulo": "Novena_Imaculada_1dia",
+    "texto": "<b>1º dia</b>\n\nOh! Santíssimo Filho de Maria Imaculada e benigníssimo Redentor nosso:\n\nAssim como preservaste a Maria do pecado original em sua Imaculada Concepção, e a nós nos fizeste o grande beneficio de livramos dele por meio de teu Santo batismo, assim vos rogamos humildemente nos concedas a graça de nos portarmos sempre como bons cristãos, regenerados em ti, Nosso Pai Altíssimo.",
+    "oculta": false,
+    "colapsarNaFala": false
+  },
+  {
+    "id": "oficial_mx9kc91u",
+    "titulo": "Novena_Imaculada_2dia",
+    "texto": "<b>2º dia</b>\n\nOh! Santíssimo Filho de Maria Imaculada e benigníssimo Redentor nosso:\n\nAssim como preservaste a Maria de todo pecado mortal em toda sua vida e a nós nos dais graça para evita-lo e o Sacramento da confissão para remedia-lo, assim vos rogamos humildemente, por intercessão de tua Mãe Imaculada, nos concedas a graça de não cometer nunca pecado mortal, e se acontecer tão terrível desgraça, a de sair dele quanto antes por meio de uma boa confissão.",
+    "oculta": false,
+    "colapsarNaFala": false
+  },
+  {
+    "id": "oficial_mx9kdouv",
+    "titulo": "Novena_Imaculada_3dia",
+    "texto": "<b>3º dia</b>\n\nOh! Santíssimo Filho de Maria Imaculada e benigníssimo Redentor nosso:\n\nAssim como preservaste a Maria de todo pecado venial em toda sua vida, e a nós nos pedes que purifiquemos mais e mais nossas almas para sermos dignos de ti, assim vos rogamos humildemente, por intercessão de tua Mãe Imaculada, nos concedas a graça de evitar os pecados veniais e a de procurar e obter cada dia mais pureza e delicadeza de consciência.",
+    "oculta": false,
+    "colapsarNaFala": false
+  },
+  {
+    "id": "oficial_mx9l7byg",
+    "titulo": "Novena_Imaculada_4dia",
+    "texto": "<b>4º dia</b>\n\nOh! Santíssimo Filho de Maria Imaculada e benigníssimo Redentor nosso:\n\nAssim como livrais a Maria da inclinação ao pecado e lhe destes domínio perfeito sobre todas suas paixões, assim vos rogamos humildemente, por intercessão de Maria Imaculada, nos concedas a graça de ir domando nossas paixões e destruindo nossas más inclinações, para que vos possamos servir, com verdadeira liberdade de espírito, sem imperfeição nenhuma.",
+    "oculta": false,
+    "colapsarNaFala": false
+  },
+  {
+    "id": "oficial_mx9l7zmu",
+    "titulo": "Novena_Imaculada_5dia",
+    "texto": "<b>5º dia</b>\n\nOh! Santíssimo Filho de Maria Imaculada e benigníssimo Redentor nosso:\n\nAssim como, desde o primeiro instante de sua Concepção, destes a Maria mais graça que a todos os Santos e anjos do céu, assim vos rogamos humildemente, por intercessão de tua Mãe Imaculada, nos inspires um apreço singular da divina graça que Vós nos adquiriste com teu sangue, e nos concedas o aumentar mais e mais com nossas boas obras e com a recepção de teus Santos Sacramentos, especialmente o da Comunhão.",
+    "oculta": false,
+    "colapsarNaFala": false
+  },
+  {
+    "id": "oficial_mx9l8nky",
+    "titulo": "Novena_Imaculada_6dia",
+    "texto": "<b>6º dia</b>\n\nOh! Santíssimo Filho de Maria Imaculada e benigníssimo Redentor nosso:\n\nAssim como, desde o primeiro momento, destes a Maria, com toda plenitude, as virtudes sobrenaturais e os dons do Espírito Santo, assim vos suplicamos humildemente, por intercessão de tua Mãe Imaculada, nos concedas a nós a abundancia destes mesmos dons e virtudes, para que possamos vencer todas as tentações e tenhamos muitos atos de virtude dignos de nossa profissão de cristãos.",
+    "oculta": false,
+    "colapsarNaFala": false
+  },
+  {
+    "id": "oficial_mx9l9cp4",
+    "titulo": "Novena_Imaculada_7dia",
+    "texto": "<b>7º dia</b>\n\nOh! Santíssimo Filho de Maria Imaculada e benigníssimo Redentor nosso:\n\nAssim como destes a Maria, entre as demais virtudes, uma pureza e castidade eximia, pela qual é chamada Virgem das virgens, assim vos suplicamos, por intercessão de tua Mãe Imaculada, nos concedas a dificilíssima virtude da castidade, que tantos tem conservado mediante a devoção da Virgem e tua proteção.",
+    "oculta": false,
+    "colapsarNaFala": false
+  },
+  {
+    "id": "oficial_mx9la8ay",
+    "titulo": "Novena_Imaculada_8dia",
+    "texto": "<b>8º dia</b>\n\nOh! Santíssimo Filho de Maria Imaculada e benigníssimo Redentor nosso:\n\nAssim como destes a Maria a graça de uma ardentíssima caridade e amor de Deus sobre todas as coisas, assim vos rogamos humildemente, por intercessão de tua Mãe Imaculada, nos concedas um amor sincero de ti,\n\nOh! Deus Senhor nosso!\n\nNosso verdadeiro bem, nosso bem feitor, nosso Pai, e que antes queiramos perder todas as coisas que ofender-Vos com um somente pecado.",
+    "oculta": false,
+    "colapsarNaFala": false
+  },
+  {
+    "id": "oficial_mx9laxeq",
+    "titulo": "Novena_Imaculada_9dia",
+    "texto": "<b>9º dia</b>\n\nOh! Santíssimo Filho de Maria Imaculada e benigníssimo Redentor nosso:\n\nAssim como tens concedido a Maria a graça de ir ao céu e de ser nele colocada no primeiro lugar depois de Vós, vos suplicamos humildemente, por intercessão de Maria Imaculada, nos concedas uma boa morte, que recebamos bem os últimos sacramentos, que expiremos sem mancha nenhuma de pecado na consciência e vamos ao céu, para sempre aproveitar, em tua companhia e a de nossa Mãe, com todos os que se tem salvado por ela.",
+    "oculta": false,
+    "colapsarNaFala": false
+  },
+  {
+    "id": "oficial_mx9lcsuc",
+    "titulo": "Novena_Imaculada_final",
+    "texto": "<b>Orações finais</b>\n\nBendita seja tua pureza e eternamente o seja, pois todo um Deus se recreia em tão graciosa beleza.\n\nA ti, celestial Princesa, Virgem Sagrada Maria, vos ofereço neste dia alma, vida e coração.\n\nOlhai-me com compaixão, não me deixes, Mãe minha.\n\n[Ave Maria|oficial_ave_maria]{3}\n\nTua Imaculada Concepção, Oh! Virgem Mãe de Deus, anunciou alegria ao universo inteiro.\n\nOração. Oh! Deus meu, que pela Imaculada Concepção da Virgem, preparaste digna habitação a teu Filho: Vos rogamos que, assim como pela previsão da morte de teu Filho livrai-vos a ela de toda mancha, assim a nós nos concedas por sua intercessão chegar a Vós limpos de pecado. Pelo mesmo Senhor nosso Jesus Cristo. \nR. Amém.",
+    "oculta": false,
+    "colapsarNaFala": false
   }
 ];
