@@ -1,4 +1,4 @@
-const CACHE_NOME = 'minhas-oracoes-v12';
+const CACHE_NOME = 'minhas-oracoes-v13';
 const ARQUIVOS_PARA_CACHE = [
   './',
   './index.html',

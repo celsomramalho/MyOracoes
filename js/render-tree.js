@@ -611,6 +611,33 @@ function renderizarNos(nos, container, ctx, ctxRepetidoAninhado, oracaoIdAtual, 
         const chaveContas = `contas_${oracaoAtualId}_${idx}`;
         let contasConcluidas = parseInt(localStorage.getItem(chaveContas) || '0', 10);
 
+        // Aplica uma nova quantidade de contas concluídas: grava no
+        // localStorage, atualiza as bolinhas e marca/desmarca a seção.
+        // Usada tanto pelo clique numa bolinha quanto pelo botão de
+        // incremento (+1) à direita.
+        const aplicarContas = (novoValor) => {
+          contasConcluidas = novoValor;
+          localStorage.setItem(chaveContas, contasConcluidas);
+
+          fileira.querySelectorAll('.conta-terco').forEach(c => {
+            const cIdx = parseInt(c.dataset.contaIdx, 10);
+            c.classList.toggle('concluida', cIdx <= contasConcluidas);
+          });
+
+          if(ctxProprio){
+            if(contasConcluidas === g.quantidade){
+              marcarSecao(ctxProprio.oracaoId, idx);
+            } else {
+              desmarcarSecao(ctxProprio.oracaoId, idx);
+            }
+          }
+        };
+
+        // A fala automática e o botão ✓ mudam as bolinhas direto na tela,
+        // sem passar por aqui. Por isso a contagem real é sempre lida das
+        // bolinhas marcadas, e não de uma variável guardada.
+        const contarConcluidas = () => fileira.querySelectorAll('.conta-terco.concluida').length;
+
         for(let i = 1; i <= g.quantidade; i++){
           const conta = document.createElement('button');
           conta.className = 'conta-terco';
@@ -621,30 +648,51 @@ function renderizarNos(nos, container, ctx, ctxRepetidoAninhado, oracaoIdAtual, 
           conta.addEventListener('click', (e) => {
             e.stopPropagation();
             const atual = parseInt(conta.dataset.contaIdx, 10);
+            contasConcluidas = contarConcluidas();
 
             if(atual === contasConcluidas){
-              contasConcluidas = atual - 1;
+              aplicarContas(atual - 1);
             } else {
-              contasConcluidas = atual;
-            }
-
-            localStorage.setItem(chaveContas, contasConcluidas);
-
-            fileira.querySelectorAll('.conta-terco').forEach(c => {
-              const cIdx = parseInt(c.dataset.contaIdx, 10);
-              c.classList.toggle('concluida', cIdx <= contasConcluidas);
-            });
-
-            if(ctxProprio){
-              if(contasConcluidas === g.quantidade){
-                marcarSecao(ctxProprio.oracaoId, idx);
-              } else {
-                desmarcarSecao(ctxProprio.oracaoId, idx);
-              }
+              aplicarContas(atual);
             }
           });
           fileira.appendChild(conta);
         }
+
+        // Botão de incremento: cada toque marca a próxima repetição.
+        // Fica à direita da fileira, na mesma coluna do botão ✓.
+        // Quando todas estão marcadas, fica desabilitado (sem ação).
+        const btnIncremento = document.createElement('button');
+        btnIncremento.type = 'button';
+        btnIncremento.className = 'btn-incremento-contas';
+        const atualizarBtnIncremento = () => {
+          const feitas = contarConcluidas();
+          const completo = feitas >= g.quantidade;
+          btnIncremento.textContent = `${feitas}/${g.quantidade}`;
+          btnIncremento.disabled = completo;
+          btnIncremento.classList.toggle('completo', completo);
+          btnIncremento.title = completo ? 'Todas as repetições feitas' : 'Marcar próxima repetição';
+          btnIncremento.setAttribute('aria-label', completo
+            ? `${feitas} de ${g.quantidade} repetições feitas`
+            : `Marcar repetição ${feitas + 1} de ${g.quantidade}`);
+        };
+        btnIncremento.addEventListener('click', (e) => {
+          e.stopPropagation();
+          const feitas = contarConcluidas();
+          if(feitas >= g.quantidade) return;
+          aplicarContas(feitas + 1);
+        });
+        fileira.appendChild(btnIncremento);
+        atualizarBtnIncremento();
+
+        // Mantém o contador do botão em dia quando as bolinhas mudam por
+        // outros caminhos (fala automática, ✓, reiniciar progresso).
+        new MutationObserver(atualizarBtnIncremento).observe(fileira, {
+          attributes: true,
+          attributeFilter: ['class'],
+          subtree: true
+        });
+
         // Filhos diretos (linhas soltas) continuam sem checks próprios (null),
         // mas ctxProprio segue disponível como ctxRepetidoAninhado para caso
         // haja outro repetido mais interno ainda.
